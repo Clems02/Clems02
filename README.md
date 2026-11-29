@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi les développeurs sont-ils en bonne santé ?
+Quel est le logiciel qui fait le plus crash Windows ?
 
-Parce qu'ils ont des fibres !
+Windows Update
 ```
 
 ```diff
-Quel est le point commun entre un enfant africain et une fleur ?
+Quelle est la différence entre une Geox et George Floyd ?
 
-Ils ont besoin d'eau pendant une semaine et après, ils meurent.
+La Geox, elle respire.
 ```
 
 ```diff
-Qu'est ce que le paradis des nécrophiles ?
+Quelle est la différence entre les blagues et les pénis ?
 
-la morgue
+Les blagues les plus courtes sont les meilleures !
 ```
 
 ```diff
-Pourquoi le pervers a connecté sa clé au porc USB ?
+Eh mam'zelle, Eh mam'zelle, tu ne serais pas une patate ?
 
-Pour regarder des clips cochons.
+Parce que j'suis cuisinier et j'aimerais bien te sauter !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 34 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 33 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Pour regarder des clips cochons.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/28/11-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:41-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/29/11-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:44-white?style=for-the-badge)
 
 
 <p align="center">
