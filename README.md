@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le logiciel qui fait le plus crash Windows ?
+Pourquoi les développeurs ont-ils toujours le même style ?
 
-Windows Update
+Car CSS'style !
 ```
 
 ```diff
-Quelle est la différence entre une Geox et George Floyd ?
+Quel est le point commun entre un verre de Pastis et un tsunami ?
 
-La Geox, elle respire.
+Plus il y a d'eau moins il y a de jaune !
 ```
 
 ```diff
-Quelle est la différence entre les blagues et les pénis ?
+J'ai dit non ! Mon gynécologue m'a dit pas de sexe pendant 3 semaines.
 
-Les blagues les plus courtes sont les meilleures !
+Et que t'as dit ton dentiste ?
 ```
 
 ```diff
-Eh mam'zelle, Eh mam'zelle, tu ne serais pas une patate ?
+Quel est le point commun entre un gynécologue myope et un chien en bonne santé ?
 
-Parce que j'suis cuisinier et j'aimerais bien te sauter !
+Ils ont tous les deux le nez mouillé.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 33 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 32 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Parce que j'suis cuisinier et j'aimerais bien te sauter !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/29/11-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:44-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/30/11-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/11:58-white?style=for-the-badge)
 
 
 <p align="center">
