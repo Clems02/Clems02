@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi les développeurs ont-ils toujours le même style ?
+Vous connaissez l'histoire de l'erreur 403 ?
 
-Car CSS'style !
+J'ai interdiction de vous la dire...
 ```
 
 ```diff
-Quel est le point commun entre un verre de Pastis et un tsunami ?
+Pourquoi personne ne sait nager au Maroc ?
 
-Plus il y a d'eau moins il y a de jaune !
+Parce que tous ceux qui savent sont déjà en France.
 ```
 
 ```diff
-J'ai dit non ! Mon gynécologue m'a dit pas de sexe pendant 3 semaines.
+Pourquoi les femmes parlent-elle autant et les hommes réfléchissent-ils autant ?
 
-Et que t'as dit ton dentiste ?
+Parce que les femmes ont quatre lèvres et les hommes deux cerveaux.
 ```
 
 ```diff
-Quel est le point commun entre un gynécologue myope et un chien en bonne santé ?
+Pourquoi faut-il enlever ses lunettes avant un alcootest ?
 
-Ils ont tous les deux le nez mouillé.
+Ça fait 2 verres en moins.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 32 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 30 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Ils ont tous les deux le nez mouillé.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/30/11-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/11:58-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/01/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/19:38-white?style=for-the-badge)
 
 
 <p align="center">
