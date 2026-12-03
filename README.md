@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Vous connaissez l'histoire de l'erreur 403 ?
+Quel est le chanteur préféré des développeurs ?
 
-J'ai interdiction de vous la dire...
+Michael Json
 ```
 
 ```diff
-Pourquoi personne ne sait nager au Maroc ?
+Quelle est la différence entre un cancer et un politicien ?
 
-Parce que tous ceux qui savent sont déjà en France.
+L'un commence dans une cellule et l'autre termine dans une cellule.
 ```
 
 ```diff
-Pourquoi les femmes parlent-elle autant et les hommes réfléchissent-ils autant ?
+Comment appelle-t-on un dinosaure gay ?
 
-Parce que les femmes ont quatre lèvres et les hommes deux cerveaux.
+Un tripotanus
 ```
 
 ```diff
-Pourquoi faut-il enlever ses lunettes avant un alcootest ?
+Les peintres utilisent, de l'imagination, de la créativité et...
 
-Ça fait 2 verres en moins.
+De la peinture.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 30 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 29 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Pourquoi faut-il enlever ses lunettes avant un alcootest ?
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/01/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/19:38-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/03/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/00:46-white?style=for-the-badge)
 
 
 <p align="center">
