@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le chanteur préféré des développeurs ?
+Quand Chuck Norris lance son code pour la première fois...
 
-Michael Json
+... il fonctionne.
 ```
 
 ```diff
-Quelle est la différence entre un cancer et un politicien ?
+Quelle est la différence entre de l’eau et Pierre Palmade ?
 
-L'un commence dans une cellule et l'autre termine dans une cellule.
+L’eau est un excellent conducteur.
 ```
 
 ```diff
-Comment appelle-t-on un dinosaure gay ?
+Quelle est la différence entre toi et un chirurgien ?
 
-Un tripotanus
+Le chirurgien il ampute des jambes et toi, tu enjambes des putes !
 ```
 
 ```diff
-Les peintres utilisent, de l'imagination, de la créativité et...
+Que fait un sexe en cours de maths ?
 
-De la peinture.
+Il sexe'
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 29 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 28 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ De la peinture.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/03/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/00:46-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/04/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/03:23-white?style=for-the-badge)
 
 
 <p align="center">
