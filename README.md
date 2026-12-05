@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quand Chuck Norris lance son code pour la première fois...
+Jusqu'à combien savent compter les geeks ?
 
-... il fonctionne.
+404... car après, ils ne s'y retrouvent plus !
 ```
 
 ```diff
-Quelle est la différence entre de l’eau et Pierre Palmade ?
+Quelle est la différence entre un pédophile et un car scolaire ?
 
-L’eau est un excellent conducteur.
+Le car ne fais pas exprès de rentrer dans la petite fille...
 ```
 
 ```diff
-Quelle est la différence entre toi et un chirurgien ?
+Quel est le point commun entre un prof et des hémorroïdes ?
 
-Le chirurgien il ampute des jambes et toi, tu enjambes des putes !
+Les deux sortent du corps enseignant.
 ```
 
 ```diff
-Que fait un sexe en cours de maths ?
+Qu'est-ce qu'un gendarme sur un tracteur ?
 
-Il sexe'
+Un poulet fermier.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 28 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 27 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Il sexe'
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/04/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/03:23-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/05/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:58-white?style=for-the-badge)
 
 
 <p align="center">
