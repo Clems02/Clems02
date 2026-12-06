@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Jusqu'à combien savent compter les geeks ?
+Quel est le dieu favori des développeurs ?
 
-404... car après, ils ne s'y retrouvent plus !
+Tor
 ```
 
 ```diff
-Quelle est la différence entre un pédophile et un car scolaire ?
+Un ami me demande quel super héros je connais, je lui répond :
 
-Le car ne fais pas exprès de rentrer dans la petite fille...
+"Il y a Batman, Superman et Musulman."
 ```
 
 ```diff
-Quel est le point commun entre un prof et des hémorroïdes ?
+Quel est le point commun entre un vieux marseillais et une prostituée ?
 
-Les deux sortent du corps enseignant.
+Les deux aiment jouer avec des boules.
 ```
 
 ```diff
-Qu'est-ce qu'un gendarme sur un tracteur ?
+Eh mam'zelle, Eh mam'zelle, tu ne serais pas une patate ?
 
-Un poulet fermier.
+Parce que j'suis cuisinier et j'aimerais bien te sauter !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 27 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 26 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Un poulet fermier.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/05/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:58-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/06/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:38-white?style=for-the-badge)
 
 
 <p align="center">
