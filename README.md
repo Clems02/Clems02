@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le dieu favori des développeurs ?
+Quel est le point commun entre le C et les impôts ?
 
-Tor
+Il faut tout déclarer.
 ```
 
 ```diff
-Un ami me demande quel super héros je connais, je lui répond :
+Pourquoi un breton préfère avoir Parkinson qu'Alzheimer ?
 
-"Il y a Batman, Superman et Musulman."
+Il vaut mieux renverser la moitié de son verre que d'oublier de le boire.
 ```
 
 ```diff
-Quel est le point commun entre un vieux marseillais et une prostituée ?
+Quel est le point commun entre une pantoufle et une pute ?
 
-Les deux aiment jouer avec des boules.
+Les deux quand tu rentre dedans tu veut plus en sortir
 ```
 
 ```diff
-Eh mam'zelle, Eh mam'zelle, tu ne serais pas une patate ?
+Pourquoi Lenny trace un trait sur la phrase ?
 
-Parce que j'suis cuisinier et j'aimerais bien te sauter !
+Parce que Lenny barre !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 26 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 25 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Parce que j'suis cuisinier et j'aimerais bien te sauter !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/06/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:38-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/07/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/11:50-white?style=for-the-badge)
 
 
 <p align="center">
