@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le point commun entre le C et les impôts ?
+Quel est le chanteur préféré des développeurs ?
 
-Il faut tout déclarer.
+Michael Json
 ```
 
 ```diff
-Pourquoi un breton préfère avoir Parkinson qu'Alzheimer ?
+Quel est le point commun entre une bouteille de champagne et un épileptique ?
 
-Il vaut mieux renverser la moitié de son verre que d'oublier de le boire.
+Quand tu secoues ça mousse.
 ```
 
 ```diff
-Quel est le point commun entre une pantoufle et une pute ?
+Que fais un zoophile dans un pré ?
 
-Les deux quand tu rentre dedans tu veut plus en sortir
+Il joue à saute mouton...
 ```
 
 ```diff
-Pourquoi Lenny trace un trait sur la phrase ?
+Bon, on joue au poker ou on s'encule ?
 
-Parce que Lenny barre !
+Perso, je n'aime pas trop le poker alors...
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 25 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 23 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Parce que Lenny barre !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/07/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/11:50-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/08/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/13:30-white?style=for-the-badge)
 
 
 <p align="center">
