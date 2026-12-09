@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le chanteur préféré des développeurs ?
+De nos jours, le zip...
 
-Michael Json
+... ça devient rar.
 ```
 
 ```diff
-Quel est le point commun entre une bouteille de champagne et un épileptique ?
+Quel est le language de programmation préféré de Hitler ?
 
-Quand tu secoues ça mousse.
+Le CSS
 ```
 
 ```diff
-Que fais un zoophile dans un pré ?
+Le soir, un homme lit le journal et dit à sa femme : Dis c'est chaud quand même, une femme s'est faite baiser par 100 personnes, mais où va le monde ? Et sa femme répond :
 
-Il joue à saute mouton...
+Bah dans son cul.
 ```
 
 ```diff
-Bon, on joue au poker ou on s'encule ?
+Quel est le point commun entre une femme et une voiture de sport ?
 
-Perso, je n'aime pas trop le poker alors...
+Les deux font du bruit lorsqu'on accélère.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 23 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 22 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Perso, je n'aime pas trop le poker alors...
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/08/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/13:30-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/09/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/15:10-white?style=for-the-badge)
 
 
 <p align="center">
