@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Mon humour est tellement noir...
+Que fait un développeur en hiver ?
 
-... que son code hexadécimal est #000000.
+Du saut ASCII
 ```
 
 ```diff
-Savez-vous où l'on trouve le meilleur jardin d'enfants à New York ?
+Tout le monde immigre en France... On se fait envahir...
 
-À Manhattan, il y a deux tours niquées.
+Après les arabes et les noirs, il y a la variole du singe...
 ```
 
 ```diff
-Quel est la différence entre un footballeur, un handballeur, et un pédophile ?
+Le soir, un homme lit le journal et dit à sa femme : Dis c'est chaud quand même, une femme s'est faite baiser par 100 personnes, mais où va le monde ? Et sa femme répond :
 
-Le footballeur marque du pied, le handballeur de la main, et le pédophile Marc Dutroux
+Bah dans son cul.
 ```
 
 ```diff
-Deux hommes discutent dans un café : "J'ai lu dans le journal qu'un homme a tué sa femme le lendemain de sa nuit de noces."
+Quand mon verre est plein, je le vide
 
-L'autre répond alors : "Parfois la nuit porte conseil."
+Quand mon verre est vide, je me plains !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 21 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 20 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ L'autre répond alors : "Parfois la nuit porte conseil."
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/10/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/17:01-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/11/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/18:27-white?style=for-the-badge)
 
 
 <p align="center">
