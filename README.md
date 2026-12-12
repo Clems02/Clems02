@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Que fait un développeur en hiver ?
+Une notice me disait : Nécessite Windows XP ou mieux.
 
-Du saut ASCII
+J'ai donc installé Linux.
 ```
 
 ```diff
-Tout le monde immigre en France... On se fait envahir...
+Que fait un oiseau au-dessus d'un camp de concentration ?
 
-Après les arabes et les noirs, il y a la variole du singe...
+Cuit Cuit !
 ```
 
 ```diff
-Le soir, un homme lit le journal et dit à sa femme : Dis c'est chaud quand même, une femme s'est faite baiser par 100 personnes, mais où va le monde ? Et sa femme répond :
+On aurait dû filmer notre nuit d'amour !
 
-Bah dans son cul.
+Oh, moi tu sais, les courts métrages...
 ```
 
 ```diff
-Quand mon verre est plein, je le vide
+Que fait un sexe en cours de maths ?
 
-Quand mon verre est vide, je me plains !
+Il sexe'
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 20 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 19 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Quand mon verre est vide, je me plains !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/11/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/18:27-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/12/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/17:05-white?style=for-the-badge)
 
 
 <p align="center">
