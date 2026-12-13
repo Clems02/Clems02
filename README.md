@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Une notice me disait : Nécessite Windows XP ou mieux.
+Quand Chuck Norris se retrouve face à un null pointer exception...
 
-J'ai donc installé Linux.
+Il change la variable sans modifier le code.
 ```
 
 ```diff
-Que fait un oiseau au-dessus d'un camp de concentration ?
+Quel est l'avantage d'être Chinois ?
 
-Cuit Cuit !
+De pouvoir acheter local n'importe où.
 ```
 
 ```diff
-On aurait dû filmer notre nuit d'amour !
+Quel est le point commun entre une blonde et un écureuil ?
 
-Oh, moi tu sais, les courts métrages...
+Les deux courent après les glands !
 ```
 
 ```diff
-Que fait un sexe en cours de maths ?
+Hier, j'ai croisé 2 roux. Vous savez ce que je leur ai demandé ?
 
-Il sexe'
+Bah alors, il est où le guidon ?
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 19 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 18 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Il sexe'
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/12/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/17:05-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/13/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/16:19-white?style=for-the-badge)
 
 
 <p align="center">
