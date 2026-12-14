@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quand Chuck Norris se retrouve face à un null pointer exception...
+Comment appelle-t-on un trucage photo ?
 
-Il change la variable sans modifier le code.
+Un Faux-to-chopage
 ```
 
 ```diff
-Quel est l'avantage d'être Chinois ?
+Quel est le point commun entre du vin et un enfant ?
 
-De pouvoir acheter local n'importe où.
+J'ai les deux dans ma cave.
 ```
 
 ```diff
-Quel est le point commun entre une blonde et un écureuil ?
+J'ai mis une SDF enceinte....
 
-Les deux courent après les glands !
+comme ça elle a le ventre plein pendant 9 mois
 ```
 
 ```diff
-Hier, j'ai croisé 2 roux. Vous savez ce que je leur ai demandé ?
+Que dit une bière quand elle tombe dans l'eau ?
 
-Bah alors, il est où le guidon ?
+Je sais panaché.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 18 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 17 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Bah alors, il est où le guidon ?
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/13/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/16:19-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/14/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/17:45-white?style=for-the-badge)
 
 
 <p align="center">
