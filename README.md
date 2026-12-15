@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Comment appelle-t-on un trucage photo ?
+Pourquoi ceux qui votent Trump ne font pas de programmation ?
 
-Un Faux-to-chopage
+Car une erreur "403: Forbidden" arrive vite.
 ```
 
 ```diff
-Quel est le point commun entre du vin et un enfant ?
+Comment appelle-t-on deux noirs dans un sac de couchage ?
 
-J'ai les deux dans ma cave.
+Un Twix
 ```
 
 ```diff
-J'ai mis une SDF enceinte....
+Quelle est la différence entre la bite et un gite ?
 
-comme ça elle a le ventre plein pendant 9 mois
+Le gîte, on l’a bite et la bite on la gîte !
 ```
 
 ```diff
-Que dit une bière quand elle tombe dans l'eau ?
+L'amour, c'est comme la grippe...
 
-Je sais panaché.
+... on l'attrape dans la rue, et on le résout au lit.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 17 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 16 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Je sais panaché.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/14/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/17:45-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/15/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/21:55-white?style=for-the-badge)
 
 
 <p align="center">
