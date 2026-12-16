@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi ceux qui votent Trump ne font pas de programmation ?
+Pourquoi vaut il mieux être software que hardware ?
 
-Car une erreur "403: Forbidden" arrive vite.
+Car c’est le hardware qui prend des coups quand le software plante.
 ```
 
 ```diff
-Comment appelle-t-on deux noirs dans un sac de couchage ?
+On n'est jamais mieux servi que par Swamem
 
-Un Twix
+C'est le nom de mon domestique
 ```
 
 ```diff
-Quelle est la différence entre la bite et un gite ?
+Quel est le point commun entre une pantoufle et une pute ?
 
-Le gîte, on l’a bite et la bite on la gîte !
+Les deux quand tu rentre dedans tu veut plus en sortir
 ```
 
 ```diff
-L'amour, c'est comme la grippe...
+Quelle est la différence entre un Courtier de Wall Street et un Acteur Porno ?
 
-... on l'attrape dans la rue, et on le résout au lit.
+Le courtier a des actions en bourse alors que l'acteur à les bourses en action.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 16 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 15 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ L'amour, c'est comme la grippe...
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/15/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/21:55-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/16/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/13:37-white?style=for-the-badge)
 
 
 <p align="center">
