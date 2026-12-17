@@ -2,27 +2,27 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi vaut il mieux être software que hardware ?
+C'est officiel, nous avons trouvé la source qui rend aveugle 80 % de la population !
 
-Car c’est le hardware qui prend des coups quand le software plante.
+Le mode jour des applications !
 ```
 
 ```diff
-On n'est jamais mieux servi que par Swamem
+Combien d'arabe faut-il pour démarrer une émeute ?
 
-C'est le nom de mon domestique
+-1
 ```
 
 ```diff
-Quel est le point commun entre une pantoufle et une pute ?
+Quelle est la durée de vie d’une moule ?
 
-Les deux quand tu rentre dedans tu veut plus en sortir
+Douze ou treize ans, car après, il y a des poils et ça s’appelle une chatte.
 ```
 
 ```diff
-Quelle est la différence entre un Courtier de Wall Street et un Acteur Porno ?
+Arriver à un certain âge, lorsqu'un femme vous demande si vous en avez une petite ou une grosse, …
 
-Le courtier a des actions en bourse alors que l'acteur à les bourses en action.
+… elle parle de votre retraite.
 ```
 
 <br/>
@@ -40,7 +40,7 @@ Le courtier a des actions en bourse alors que l'acteur à les bourses en action.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/16/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/13:37-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/17/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:40-white?style=for-the-badge)
 
 
 <p align="center">
