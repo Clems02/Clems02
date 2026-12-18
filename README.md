@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-C'est officiel, nous avons trouvé la source qui rend aveugle 80 % de la population !
+Quel est le 2ème métier d’un développeur ?
 
-Le mode jour des applications !
+CSharpentier
 ```
 
 ```diff
-Combien d'arabe faut-il pour démarrer une émeute ?
+Mon chat est mort... Je voudrais tellement en avoir un autre pareil !
 
--1
+Mais qu'est-ce que tu ferais de deux chats morts ?
 ```
 
 ```diff
-Quelle est la durée de vie d’une moule ?
+Le sexe, c'est l'inverse des maths.
 
-Douze ou treize ans, car après, il y a des poils et ça s’appelle une chatte.
+Plus c'est dur et mieux ça rentre.
 ```
 
 ```diff
-Arriver à un certain âge, lorsqu'un femme vous demande si vous en avez une petite ou une grosse, …
+Quel est le point commun entre une femme et une piscine ?
 
-… elle parle de votre retraite.
+Ça coûte cher à l'entretien par rapport au temps que l'on passe dedans.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 15 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 14 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Arriver à un certain âge, lorsqu'un femme vous demande si vous en avez une pet
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/17/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:40-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/18/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:34-white?style=for-the-badge)
 
 
 <p align="center">
