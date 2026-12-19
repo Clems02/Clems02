@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le 2ème métier d’un développeur ?
+C'est l'histoire d'une cocotte-minute connectée...
 
-CSharpentier
+... qui utilise WinRAR pour décompresser.
 ```
 
 ```diff
-Mon chat est mort... Je voudrais tellement en avoir un autre pareil !
+Deux juifs regardent la mer, quand soudain un dit : "Regarde David, la mer monte !"
 
-Mais qu'est-ce que tu ferais de deux chats morts ?
+Et David répond : "Vas-y achètes !"
 ```
 
 ```diff
-Le sexe, c'est l'inverse des maths.
+Les actrices de porno sont les personnes les plus actives dans la vie.
 
-Plus c'est dur et mieux ça rentre.
+Les autres ne branlent rien.
 ```
 
 ```diff
-Quel est le point commun entre une femme et une piscine ?
+Quel est le point commun entre un homme au réveil et un élastique ?
 
-Ça coûte cher à l'entretien par rapport au temps que l'on passe dedans.
+Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 14 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 13 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Quel est le point commun entre une femme et une piscine ?
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/18/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:34-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/19/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:14-white?style=for-the-badge)
 
 
 <p align="center">
