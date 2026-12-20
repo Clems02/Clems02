@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-C'est l'histoire d'une cocotte-minute connectée...
+À quel jeu jouent les développeurs russes ?
 
-... qui utilise WinRAR pour décompresser.
+À la roulette-rust.
 ```
 
 ```diff
-Deux juifs regardent la mer, quand soudain un dit : "Regarde David, la mer monte !"
+Quel est le point commun entre un clown et un noir ?
 
-Et David répond : "Vas-y achètes !"
+Le nez gros...
 ```
 
 ```diff
-Les actrices de porno sont les personnes les plus actives dans la vie.
+Une fille dit à son frère : "Tu sais que tu fais l'amour beaucoup mieux que papa ?"
 
-Les autres ne branlent rien.
+Je sais, maman me l'a déjà dit...
 ```
 
 ```diff
-Quel est le point commun entre un homme au réveil et un élastique ?
+Pourquoi aucun éléphant n'est informaticien ?
 
-Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
+Parce qu'ils ont peur de la souris.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 13 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 12 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/19/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:14-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/20/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:30-white?style=for-the-badge)
 
 
 <p align="center">
