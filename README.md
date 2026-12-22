@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-C'est l'histoire d'une cocotte-minute connectée...
+Pourquoi lorsqu'on mange une poutine le goût arrive 5 secondes après ?
 
-... qui utilise WinRAR pour décompresser.
+Parce que le GouLag
 ```
 
 ```diff
-Je ne suis pas raciste, le racisme est un crime...
+Quel est la différence entre une Tesla et un tas de bébé mort ?
 
-et ce sont les étrangers qui font des crimes.
+Je n'ai pas de Tesla dans ma cave.
 ```
 
 ```diff
-Quel est le point commun entre un cunnilingus et un lapsus ?
+Que fais un zoophile dans un pré ?
 
-Une erreur de langue et vous êtes vite dans la merde.
+Il joue à saute mouton...
 ```
 
 ```diff
-Quel est le point commun entre la poitrine d'une femme et un train électrique ?
+Une fille m'a appelé pour me dire "Viens chez moi, y a personne".
 
-C'est fait pour les enfants, mais c'est papa qui y joue.
+J'ai foncé chez elle, puis j'ai sonné, mais il n'y avait personne.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 11 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 10 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ C'est fait pour les enfants, mais c'est papa qui y joue.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/21/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:18-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/22/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:17-white?style=for-the-badge)
 
 
 <p align="center">
