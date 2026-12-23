@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi lorsqu'on mange une poutine le goût arrive 5 secondes après ?
+Que dit un programmeur SQL pour exprimer son mépris ?
 
-Parce que le GouLag
+SELECT finger FROM hand WHERE id=3;
 ```
 
 ```diff
-Quel est la différence entre une Tesla et un tas de bébé mort ?
+Pourquoi Zemmour enlève-t-il tous les poils blancs de son derrière ?
 
-Je n'ai pas de Tesla dans ma cave.
+Pour laisser tous les noirs dans la merde
 ```
 
 ```diff
-Que fais un zoophile dans un pré ?
+Le soir, un homme lit le journal et dit à sa femme : Dis c'est chaud quand même, une femme s'est faite baiser par 100 personnes, mais où va le monde ? Et sa femme répond :
 
-Il joue à saute mouton...
+Bah dans son cul.
 ```
 
 ```diff
-Une fille m'a appelé pour me dire "Viens chez moi, y a personne".
+Un mari demande a sa femme : "Est-ce que je t'ai déjà dit une fois que tu cuisines bien ?"  - Non pourquoi ?
 
-J'ai foncé chez elle, puis j'ai sonné, mais il n'y avait personne.
+Alors pourquoi tu continues ?
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 10 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 9 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ J'ai foncé chez elle, puis j'ai sonné, mais il n'y avait personne.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/22/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:17-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/23/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:56-white?style=for-the-badge)
 
 
 <p align="center">
