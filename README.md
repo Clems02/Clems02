@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Que dit un programmeur SQL pour exprimer son mépris ?
+Tu ne serais pas un câble Ethernet ?
 
-SELECT finger FROM hand WHERE id=3;
+Car je sens qu'il y a une connexion entre nous deux.
 ```
 
 ```diff
-Pourquoi Zemmour enlève-t-il tous les poils blancs de son derrière ?
+Qu'est-ce qui a deux pattes et qui saigne ?
 
-Pour laisser tous les noirs dans la merde
+Un demi-chien...
 ```
 
 ```diff
-Le soir, un homme lit le journal et dit à sa femme : Dis c'est chaud quand même, une femme s'est faite baiser par 100 personnes, mais où va le monde ? Et sa femme répond :
+Quelle est la différence entre un tampon et un téléphone ?
 
-Bah dans son cul.
+Avec le tampon, on sait qui est au bout du fil.
 ```
 
 ```diff
-Un mari demande a sa femme : "Est-ce que je t'ai déjà dit une fois que tu cuisines bien ?"  - Non pourquoi ?
+Comment appelle-t-on une blonde pendue par les pieds dans un garage ?
 
-Alors pourquoi tu continues ?
+Une clé à pipe
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 9 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 8 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Alors pourquoi tu continues ?
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/23/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:56-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/24/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:04-white?style=for-the-badge)
 
 
 <p align="center">
