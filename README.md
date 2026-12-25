@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Tu ne serais pas un câble Ethernet ?
+Comment appelle-t-on un bug sur une plateforme musicale ?
 
-Car je sens qu'il y a une connexion entre nous deux.
+Une Spoti-faille.
 ```
 
 ```diff
-Qu'est-ce qui a deux pattes et qui saigne ?
+Ceux de droite sont racistes...
 
-Un demi-chien...
+... il ne faut pas se voiler la face.
 ```
 
 ```diff
-Quelle est la différence entre un tampon et un téléphone ?
+À quoi reconnaît-on le slip de Dark Vador ?
 
-Avec le tampon, on sait qui est au bout du fil.
+À son côté obscur.
 ```
 
 ```diff
-Comment appelle-t-on une blonde pendue par les pieds dans un garage ?
+Un homme dit à sa femme : Ton cul est comme le Soleil.
 
-Une clé à pipe
+On le voit de loin...
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 8 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 7 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Une clé à pipe
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/24/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:04-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/25/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:16-white?style=for-the-badge)
 
 
 <p align="center">
