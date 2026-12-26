@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Comment appelle-t-on un bug sur une plateforme musicale ?
+Quel est le point commun entre les voitures et les ordinateurs ?
 
-Une Spoti-faille.
+Les mauvais pilotes sont problématiques.
 ```
 
 ```diff
-Ceux de droite sont racistes...
+Pourquoi les poulets ont des ailes alors qu'ils ne volent pas ?
 
-... il ne faut pas se voiler la face.
+Et pourquoi les Arabes n'ont pas d'ailes alors qu'ils volent ?
 ```
 
 ```diff
-À quoi reconnaît-on le slip de Dark Vador ?
+Pourquoi utilise-t-on un préservatif 2 fois ?
 
-À son côté obscur.
+On l'utilise une fois quand on a chaud, une fois quand on a soif.
 ```
 
 ```diff
-Un homme dit à sa femme : Ton cul est comme le Soleil.
+Quand il était petit, quel était le nom de papy Roro ?
 
-On le voit de loin...
+Roro...
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 7 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 6 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ On le voit de loin...
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/25/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:16-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/26/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:51-white?style=for-the-badge)
 
 
 <p align="center">
