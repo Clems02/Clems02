@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le point commun entre les voitures et les ordinateurs ?
+De nos jours, le zip...
 
-Les mauvais pilotes sont problématiques.
+... ça devient rar...
 ```
 
 ```diff
-Pourquoi les poulets ont des ailes alors qu'ils ne volent pas ?
+Quelle est la différence entre une sortie scolaire et un nuage ?
 
-Et pourquoi les Arabes n'ont pas d'ailes alors qu'ils volent ?
+J'ai roulé droit dans l'un, mais pas dans l'autre.
 ```
 
 ```diff
-Pourquoi utilise-t-on un préservatif 2 fois ?
+Qu'est-ce qui commence par un B et qui finit par un G (jet) ?
 
-On l'utilise une fois quand on a chaud, une fois quand on a soif.
+Une branlette
 ```
 
 ```diff
-Quand il était petit, quel était le nom de papy Roro ?
+Pourquoi la reine est-elle la pièce qui se déplace le mieux aux échecs ?
 
-Roro...
+Car le plateau ressemble au carrelage de la cuisine.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 6 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 5 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Roro...
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/26/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/08:51-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/27/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:06-white?style=for-the-badge)
 
 
 <p align="center">
