@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-De nos jours, le zip...
+Quel est le point commun entre les voitures et les ordinateurs ?
 
-... ça devient rar...
+Les mauvais pilotes sont problématiques.
 ```
 
 ```diff
-Quelle est la différence entre une sortie scolaire et un nuage ?
+Ce n’est pas l’habit qui fait le moine, …
 
-J'ai roulé droit dans l'un, mais pas dans l'autre.
+… mais c’est le chinois qui fait l’habit.
 ```
 
 ```diff
-Qu'est-ce qui commence par un B et qui finit par un G (jet) ?
+Que fais un zoophile dans un pré ?
 
-Une branlette
+Il joue à saute mouton...
 ```
 
 ```diff
-Pourquoi la reine est-elle la pièce qui se déplace le mieux aux échecs ?
+Un éléphant croise un homme sur une plage nudiste. Que lui dit-il ?
 
-Car le plateau ressemble au carrelage de la cuisine.
+"Eh, c'est avec ça que tu manges ?"
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 5 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 4 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Car le plateau ressemble au carrelage de la cuisine.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/27/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:06-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/28/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:02-white?style=for-the-badge)
 
 
 <p align="center">
