@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quel est le point commun entre les voitures et les ordinateurs ?
+Quand est ce que Windows ne bug pas ?
 
-Les mauvais pilotes sont problématiques.
+Quand l'ordinateur est éteint.
 ```
 
 ```diff
-Ce n’est pas l’habit qui fait le moine, …
+Quelle est la différence entre un wagon rempli de balles de ping pong et un wagon rempli de juifs ?
 
-… mais c’est le chinois qui fait l’habit.
+Il y en a un qu'on ne peut pas décharger à la fourche.
 ```
 
 ```diff
-Que fais un zoophile dans un pré ?
+Qu'est-ce que les hommes apprécient plus que le sexe ?
 
-Il joue à saute mouton...
+Que leurs amis les croient quand ils en parlent.
 ```
 
 ```diff
-Un éléphant croise un homme sur une plage nudiste. Que lui dit-il ?
+Ta mère c’est comme Pac-Man...
 
-"Eh, c'est avec ça que tu manges ?"
+Elle aime manger les boules...
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 4 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 3 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Un éléphant croise un homme sur une plage nudiste. Que lui dit-il ?
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/28/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/10:02-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/29/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:48-white?style=for-the-badge)
 
 
 <p align="center">
