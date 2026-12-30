@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quand est ce que Windows ne bug pas ?
+Pourquoi les développeurs n'aiment pas les forêts ?
 
-Quand l'ordinateur est éteint.
+C'est rempli de bugs !
 ```
 
 ```diff
-Quelle est la différence entre un wagon rempli de balles de ping pong et un wagon rempli de juifs ?
+Que dit-on à l’enterrement d’un comptable ?
 
-Il y en a un qu'on ne peut pas décharger à la fourche.
+Qu’il comptait beaucoup pour les gens
 ```
 
 ```diff
-Qu'est-ce que les hommes apprécient plus que le sexe ?
+Quel est le point commun entre une femme et une pantoufle?
 
-Que leurs amis les croient quand ils en parlent.
+Plus tu la mets plus elle sent !
 ```
 
 ```diff
-Ta mère c’est comme Pac-Man...
+Quel est le point commun entre un homme au réveil et un élastique ?
 
-Elle aime manger les boules...
+Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 3 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 2 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Elle aime manger les boules...
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/29/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:48-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/30/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:39-white?style=for-the-badge)
 
 
 <p align="center">
