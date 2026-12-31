@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Pourquoi les développeurs n'aiment pas les forêts ?
+Qu'est-ce qu'un terroriste sur un fauteuil roulant ?
 
-C'est rempli de bugs !
+Une RC-XD
 ```
 
 ```diff
-Que dit-on à l’enterrement d’un comptable ?
+Un gamin, perpétuellement inquiet, demande à ses parents, "Est-ce que j'ai été adopté ?"
 
-Qu’il comptait beaucoup pour les gens
+Pas encore. Nous n'avons mis l'annonce qu'hier !
 ```
 
 ```diff
-Quel est le point commun entre une femme et une pantoufle?
+Quelles sont vos matières préférées ?
 
-Plus tu la mets plus elle sent !
+Maths et Dessin !
 ```
 
 ```diff
-Quel est le point commun entre un homme au réveil et un élastique ?
+Quel est le point commun entre un mauvais musicien et un cancre ?
 
-Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
+Les deux ont de mauvaises notes.
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 2 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 1 jours de blagues avant la fin de l'année 2026 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Eh bien, il s'étire, il s'étire, il s'étire, et il pète !
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/30/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:39-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/31/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:40-white?style=for-the-badge)
 
 
 <p align="center">
