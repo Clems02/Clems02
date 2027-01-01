@@ -2,21 +2,21 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Qu'est-ce qu'un terroriste sur un fauteuil roulant ?
+Quelle est la console préférée des chats ?
 
-Une RC-XD
+La PS cat.
 ```
 
 ```diff
-Un gamin, perpétuellement inquiet, demande à ses parents, "Est-ce que j'ai été adopté ?"
+Quel type de personnes a la tête dans les nuages ?
 
-Pas encore. Nous n'avons mis l'annonce qu'hier !
+Les japonais de 1945
 ```
 
 ```diff
-Quelles sont vos matières préférées ?
+Comment s'appelle un agent secret qui regarde un porno ?
 
-Maths et Dessin !
+James Band
 ```
 
 ```diff
@@ -28,7 +28,7 @@ Les deux ont de mauvaises notes.
 <br/>
 
 > [!NOTE]
-> Il reste 1 jours de blagues avant la fin de l'année 2026 ! <br/>
+> Il reste 365 jours de blagues avant la fin de l'année 2027 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Les deux ont de mauvaises notes.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/31/12-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:40-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/01/01-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:57-white?style=for-the-badge)
 
 
 <p align="center">
