@@ -2,33 +2,33 @@
 <h1>Les blagues du jour pour se détendre ! 😇</h1>
 
 ```diff
-Quelle est la console préférée des chats ?
+Que fait un développeur en hiver ?
 
-La PS cat.
+Du saut ASCII
 ```
 
 ```diff
-Quel type de personnes a la tête dans les nuages ?
+Comment appelle-t'on une prostituée soviétique ?
 
-Les japonais de 1945
+Cumrade.
 ```
 
 ```diff
-Comment s'appelle un agent secret qui regarde un porno ?
+Comment appelle-t-on un préservatif pour statue ?
 
-James Band
+Une capote en glaise.
 ```
 
 ```diff
-Quel est le point commun entre un mauvais musicien et un cancre ?
+Quel est le nom de l'homme qui a mis le plus de femmes à quatre pattes ?
 
-Les deux ont de mauvaises notes.
+Mr Propre
 ```
 
 <br/>
 
 > [!NOTE]
-> Il reste 365 jours de blagues avant la fin de l'année 2027 ! <br/>
+> Il reste 364 jours de blagues avant la fin de l'année 2027 ! <br/>
 > Alors à demain pour ne rien manquer !
 
 <br/>
@@ -40,7 +40,7 @@ Les deux ont de mauvaises notes.
 <br/>
 
 
-![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/01/01-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:57-white?style=for-the-badge)
+![Badge](https://img.shields.io/badge/Last%20updated%20on-white?style=for-the-badge&logo=clockify)   ![Badge](https://img.shields.io/badge/02/01-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/at-white?style=for-the-badge) ![Badge](https://img.shields.io/badge/09:25-white?style=for-the-badge)
 
 
 <p align="center">
